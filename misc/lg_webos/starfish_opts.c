@@ -1,5 +1,3 @@
-#pragma once
-
 #include "options/m_option.h"
 
 struct lg_webos_starfish_opts {
@@ -8,6 +6,7 @@ struct lg_webos_starfish_opts {
 };
 
 #define OPT_BASE_STRUCT struct lg_webos_starfish_opts
+
 const struct m_sub_options lg_webos_starfish_conf = {
     .opts = (const m_option_t[]) {
         {.name = "app-id", OPT_STRING(app_id)},

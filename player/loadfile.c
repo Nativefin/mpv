@@ -25,6 +25,9 @@
 
 #include "mpv_talloc.h"
 
+#if IS_LG_WEBOS
+#include "misc/lg_webos/starfish_bridge.h"
+#endif
 #include "misc/thread_pool.h"
 #include "misc/thread_tools.h"
 #include "osdep/io.h"
@@ -43,6 +46,7 @@
 #include "options/m_property.h"
 #include "common/common.h"
 #include "common/encode.h"
+#include "common/global.h"
 #include "common/stats.h"
 #include "input/input.h"
 #include "misc/json.h"
@@ -2031,6 +2035,12 @@ static void play_current_file(struct MPContext *mpctx)
     update_demuxer_properties(mpctx);
 
     update_playback_speed(mpctx);
+
+#if IS_LG_WEBOS
+    if (mpctx->global->lg_webos_starfish) {
+        mpctx->global->lg_webos_starfish = lg_webos_init_starfish_ctx(mpctx->global, mpctx->global->log);
+    }
+#endif
 
     reinit_video_chain(mpctx);
     reinit_audio_chain(mpctx);

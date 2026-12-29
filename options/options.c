@@ -109,6 +109,9 @@ extern const struct m_sub_options wayland_conf;
 extern const struct m_sub_options wingl_conf;
 extern const struct m_sub_options vaapi_conf;
 extern const struct m_sub_options egl_conf;
+#if IS_LG_WEBOS
+extern const struct m_sub_options lg_webos_starfish_conf;
+#endif
 
 extern const struct m_sub_options mp_sub_filter_opts;
 

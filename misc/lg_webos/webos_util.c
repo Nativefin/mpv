@@ -1,3 +1,4 @@
+#include <stdbool.h>
 #include <webos-helpers/libhelpers.h>
 
 #include "misc/thread_tools.h"
