@@ -1412,6 +1412,7 @@ if host_machine.subsystem() == 'lg-webos'
 
     sources += files('misc/lg_webos/webos_util.c',
                      'misc/lg_webos/webos_util.h',
+                     'misc/lg_webos/starfish_opts.h',
                      'misc/lg_webos/starfish_bridge.cpp',
                      'misc/lg_webos/starfish_bridge.h')
 

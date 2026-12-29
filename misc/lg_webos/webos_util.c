@@ -1,9 +1,9 @@
-#include "webos_util.h"
-
 #include <webos-helpers/libhelpers.h>
 
 #include "misc/thread_tools.h"
 #include "ta/ta_talloc.h"
+
+#include "webos_util.h"
 
 static bool luna_callback(LSHandle *sh, LSMessage *reply, void *ctx) {
     struct mp_waiter *waiter = ((HContext *)ctx)->userdata;

@@ -5,6 +5,9 @@
 #include <stdint.h>
 #include "m_option.h"
 #include "common/common.h"
+#if IS_LG_WEBOS
+#include "misc/lg_webos/starfish_opts.h"
+#endif
 
 typedef struct mp_vo_opts {
     struct m_obj_settings *video_driver_list;
@@ -437,6 +440,9 @@ typedef struct MPOpts {
     struct sws_opts *sws_opts;
     struct zimg_opts *zimg_opts;
     struct egl_opts *egl_opts;
+#if IS_LG_WEBOS
+    struct lg_webos_starfish_opts *lg_webos_starfish_opts;
+#endif
 
     int cuda_device;
 } MPOpts;

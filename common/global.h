@@ -1,3 +1,7 @@
+#if IS_LG_WEBOS
+#include "misc/lg_webos/starfish_bridge.h"
+#endif
+
 #ifndef MPV_MPV_H
 #define MPV_MPV_H
 
@@ -12,6 +16,9 @@ struct mpv_global {
     struct stats_base *stats;
     struct demux_packet_pool *packet_pool;
     struct curl_ctx *curl;
+#if IS_LG_WEBOS
+    struct lg_webos_starfish_ctx *lg_webos_starfish;
+#endif
 };
 
 #endif

@@ -1008,6 +1008,10 @@ static const m_option_t mp_opts[] = {
     {"zimg", OPT_SUBSTRUCT(zimg_opts, zimg_conf)},
 #endif
 
+#if IS_LG_WEBOS
+    {"lg-webos-starfish", OPT_SUBSTRUCT(lg_webos_starfish_opts, lg_webos_starfish_conf)},
+#endif
+
     {"", OPT_SUBSTRUCT(encode_opts, encode_config)},
 
     {"play-dir", OPT_REPLACED("play-direction")},
