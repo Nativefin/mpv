@@ -35,8 +35,9 @@ lg_webos_starfish_ctx *lg_webos_init_starfish_ctx(void *parent_ptr, mp_log *pare
         ctx->log = mp_log_new(ctx, parent_log, "LG webOS Starfish API");
     }
 
-    mp_info(ctx->log, "Starfish API initialized");
-    mp_info(ctx->log, "*ctx = %p, ctx->api = %p, ctx->mutex = %p, ctx->test = %d", ctx, ctx->api.get(), &ctx->mutex, ctx->test);
+    mp_info(ctx->log, "Starfish API initialized\n");
+    mp_info(ctx->log, "*ctx = %p, ctx->api = %p, ctx->mutex = %p, ctx->test = %d\n",
+            ctx, ctx->api.get(), &ctx->mutex, ctx->test);
 
     return ctx;
 }

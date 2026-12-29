@@ -10,7 +10,8 @@ struct lg_webos_starfish_opts {
 const struct m_sub_options lg_webos_starfish_conf = {
     .opts = (const m_option_t[]) {
         {.name = "app-id", OPT_STRING(app_id)},
-        {.name = "window-id", OPT_STRING(window_id)}
+        {.name = "window-id", OPT_STRING(window_id)},
+        {0}
     },
     .size = sizeof(struct lg_webos_starfish_opts),
     .defaults = &(const struct lg_webos_starfish_opts){

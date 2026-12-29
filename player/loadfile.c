@@ -2037,7 +2037,7 @@ static void play_current_file(struct MPContext *mpctx)
     update_playback_speed(mpctx);
 
 #if IS_LG_WEBOS
-    if (mpctx->global->lg_webos_starfish) {
+    if (!mpctx->global->lg_webos_starfish) {
         mpctx->global->lg_webos_starfish = lg_webos_init_starfish_ctx(mpctx->global, mpctx->global->log);
     }
 #endif
