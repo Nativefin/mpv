@@ -1419,7 +1419,7 @@ if host_machine.subsystem() == 'lg-webos'
     dependencies += [boost_dep, helpers, playerAPIs, playerFactory, dav1d, harfbuzz, fribidi, fontconfig, bz2, unwind]
 
     add_project_arguments('-DIS_LG_WEBOS=1', language: 'c')
-    add_project_link_arguments('-static-libgcc', '-static-libstdc++', language: 'cpp')
+    add_project_link_arguments('-static-libgcc', '-static-libstdc++', '-Wl,--exclude-libs,ALL', language: 'cpp')
 endif
 
 # hwaccel
