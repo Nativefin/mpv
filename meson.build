@@ -1410,11 +1410,15 @@ if host_machine.subsystem() == 'lg-webos'
     )
     unwind = dependency('libunwind', required: true)
 
-    sources += files('misc/lg_webos/webos_util.c',
-                     'misc/lg_webos/webos_util.h',
-                     'misc/lg_webos/starfish_opts.c',
-                     'misc/lg_webos/starfish_bridge.cpp',
-                     'misc/lg_webos/starfish_bridge.h')
+    sources += files(
+        'misc/lg_webos/webos_util.c',
+        'misc/lg_webos/webos_util.h',
+        'misc/lg_webos/starfish_opts.c',
+        'misc/lg_webos/node.hpp',
+        'misc/lg_webos/starfish_bridge.cpp',
+        'misc/lg_webos/starfish_bridge.h',
+        'video/decode/lg_webos/vd_starfish.c'
+    )
 
     dependencies += [boost_dep, helpers, playerAPIs, playerFactory, dav1d, harfbuzz, fribidi, fontconfig, bz2, unwind]
 
